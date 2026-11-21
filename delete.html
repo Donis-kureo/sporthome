@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paskyros ištrynimas / Delete account — SportHome</title>
+<meta name="color-scheme" content="dark">
+<style>
+:root{--bg:#0e1420;--card:#1a2436;--accent:#38b6ff;--accent2:#27e08c;--text:#eef3fa;--muted:#93a3b8}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--bg);color:var(--text);font-family:'Segoe UI',system-ui,-apple-system,sans-serif;line-height:1.65}
+.wrap{max-width:820px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--text);text-decoration:none}
+.logo span{color:var(--accent2)}
+.lang{display:flex;gap:6px}
+.lang button{background:var(--card);color:var(--muted);border:1px solid #263349;border-radius:8px;padding:5px 12px;cursor:pointer;font-weight:600}
+.lang button.on{color:var(--text);border-color:var(--accent);background:#1c2a42}
+main{padding:12px 0 56px}
+h1{font-size:clamp(1.7rem,4.5vw,2.3rem);line-height:1.2;margin-bottom:6px}
+.meta{color:var(--muted);font-size:.9rem;margin-bottom:28px}
+h2{font-size:1.15rem;margin:30px 0 10px;color:var(--accent)}
+p,li{color:#d6dfeb;font-size:.98rem}
+p{margin-bottom:10px}
+ul{margin:0 0 12px 20px}
+li{margin-bottom:5px}
+a{color:var(--accent)}
+table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:.92rem}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #223049;vertical-align:top;color:#d6dfeb}
+th{color:var(--text);background:var(--card)}
+.box{background:var(--card);border:1px solid #223049;border-radius:12px;padding:16px 18px;margin:12px 0}
+[data-l]{display:none}
+html[lang=lt] [data-l=lt],html[lang=en] [data-l=en]{display:block}
+footer{border-top:1px solid #1d2940;padding:22px 0;color:#6d7d92;font-size:.85rem;text-align:center}
+footer .row{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center}
+footer a{color:#93a3b8}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <a class="logo" href="/">Sport<span>Home</span></a>
+  <div class="lang">
+    <button id="btn-lt" class="on" onclick="setLang('lt')">LT</button>
+    <button id="btn-en" onclick="setLang('en')">EN</button>
+  </div>
+</header>
+<main>
+<div data-l="lt">
+<h1>Paskyros ir duomenų ištrynimas</h1>
+<p class="meta">SportHome: sportas sau · „Milo group“, MB</p>
+<p>Savo SportHome paskyrą ir su ja susijusius duomenis galite ištrinti bet kada.</p>
+<h2>1 būdas – programėlėje</h2>
+<div class="box"><ol style="margin-left:20px">
+<li>Atidarykite SportHome ir prisijunkite.</li>
+<li>Eikite į <strong>Nustatymai</strong>.</li>
+<li>Paspauskite <strong>Ištrinti paskyrą</strong> ir patvirtinkite.</li>
+</ol></div>
+<h2>2 būdas – el. paštu</h2>
+<div class="box">Parašykite į <a href="mailto:info@sporthome.app?subject=Paskyros%20i%C5%A1trynimas">info@sporthome.app</a> iš el. pašto adreso, su kuriuo užsiregistravote, tema „Paskyros ištrynimas“. Paskyrą ištrinsime ir patvirtinsime per 30 dienų.</div>
+<h2>Tik dalies duomenų ištrynimas</h2>
+<div class="box">Jei norite ištrinti tik dalį duomenų (pvz., sveikatos apribojimus, svorį ar treniruočių istoriją), paskyros netrindami – parašykite į <a href="mailto:info@sporthome.app?subject=Duomen%C5%B3%20i%C5%A1trynimas">info@sporthome.app</a>, nurodykite, kuriuos duomenis ištrinti. Ištrinsime per 30 dienų.</div>
+<h2>Kas ištrinama</h2>
+<ul>
+<li>Paskyra (vartotojo ID, el. pašto adresas, vardas).</li>
+<li>Apklausos atsakymai: lytis, gimimo metai, svoris, tikslas, lygis, sveikatos apribojimai.</li>
+<li>Treniruočių planas, istorija, priminimai ir pranešimų žetonas.</li>
+</ul>
+<p>Aktyvi prenumerata atšaukiama automatiškai, prieiga baigiasi iš karto.</p>
+<h2>Kas saugoma ilgiau</h2>
+<ul>
+<li>Mokėjimų ir apskaitos įrašai (sąskaitos, mokėjimo data, suma) – tiek, kiek reikalauja Lietuvos apskaitos teisės aktai (iki 10 metų).</li>
+<li>Atsarginės kopijos – iki 30 dienų, po to ištrinamos.</li>
+</ul>
+<p>Daugiau – <a href="/privacy">privatumo politikoje</a>.</p>
+</div>
+
+<div data-l="en">
+<h1>Delete your account and data</h1>
+<p class="meta">SportHome: sportas sau · Milo group, MB</p>
+<p>You can delete your SportHome account and the data linked to it at any time.</p>
+<h2>Option 1 – in the app</h2>
+<div class="box"><ol style="margin-left:20px">
+<li>Open SportHome and sign in.</li>
+<li>Go to <strong>Settings</strong> (Nustatymai).</li>
+<li>Tap <strong>Delete account</strong> (Ištrinti paskyrą) and confirm.</li>
+</ol></div>
+<h2>Option 2 – by email</h2>
+<div class="box">Email <a href="mailto:info@sporthome.app?subject=Delete%20account">info@sporthome.app</a> from the address you registered with, subject “Delete account”. We will delete the account and confirm within 30 days.</div>
+<h2>Delete only some data</h2>
+<div class="box">To delete only some data (e.g. health limitations, weight or workout history) without deleting your account, email <a href="mailto:info@sporthome.app?subject=Delete%20data">info@sporthome.app</a> and tell us which data to delete. We will delete it within 30 days.</div>
+<h2>What is deleted</h2>
+<ul>
+<li>Account (user ID, email address, name).</li>
+<li>Onboarding answers: gender, birth year, weight, goal, level, health limitations.</li>
+<li>Workout plan, history, reminders and push token.</li>
+</ul>
+<p>Any active subscription is cancelled automatically and access ends immediately.</p>
+<h2>What is kept longer</h2>
+<ul>
+<li>Payment and accounting records (invoices, payment date, amount) – as long as Lithuanian accounting law requires (up to 10 years).</li>
+<li>Backups – up to 30 days, then deleted.</li>
+</ul>
+<p>More in our <a href="/privacy?lang=en">privacy policy</a>.</p>
+</div>
+</main>
+</div>
+<footer><div class="wrap row">
+  <span>© 2026 „Milo group“, MB</span>
+  <span>Įmonės kodas / Company code: 308170744</span>
+  <a href="/privacy">Privatumo politika / Privacy</a>
+  <a href="/terms">Naudojimo sąlygos / Terms</a>
+  <span>info@sporthome.app</span>
+</div></footer>
+<script>
+function setLang(l){
+  document.documentElement.lang=l;
+  document.getElementById('btn-lt').classList.toggle('on',l==='lt');
+  document.getElementById('btn-en').classList.toggle('on',l==='en');
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+(function(){
+  var l=null;
+  try{l=localStorage.getItem('lang')}catch(e){}
+  if(!l){var q=new URLSearchParams(location.search).get('lang');if(q)l=q;}
+  if(l==='en')setLang('en');
+})();
+</script>
+</body>
+</html>
