@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="light only">
 <title>SportHome – treniruotės namuose su trenerio vedimu</title>
 <meta name="claude:search" content="SportHome programėlės pristatymo svetainė: namų treniruotės su trenerio balso vedimu. Šviesus puslapis su telefono ekranais, pratimų nuotraukomis, Google Play ir App Store mygtukais, kainomis ir el. pašto laukeliu iPhone versijai. Nukreipimo (landing) puslapis.">
 <meta name="description" content="SportHome – namų treniruočių programėlė. Planas pagal tavo tikslą, treneris balsu veda per kiekvieną pratimą, 20–30 min per dieną. Android jau veikia, iPhone – netrukus.">
@@ -12,6 +13,7 @@
 <meta property="og:type" content="website">
 <style>
   :root{
+    color-scheme:light only;
     --bg:#f3f5f9; --white:#fff; --ink:#0f1b2d; --muted:#5d6b80; --line:#e3e8f0;
     --blue:#1f6fe5; --blue2:#3b8cff; --green:#18b26b; --orange:#ff7a29;
     --r:20px; --shadow:0 18px 50px rgba(15,27,45,.12);
@@ -151,6 +153,27 @@
     .vcap{display:flex;gap:12px;align-items:center;justify-content:center;max-width:880px;margin:16px auto 0;background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 16px;font-weight:700;color:var(--ink)}
   .vvoice{font-size:.8rem;left:12px;top:12px}
     .vhud .time{font-size:1.6rem}
+  }
+  @media (max-width:600px){
+    section{padding:38px 0}
+    .hero{padding:16px 0 26px}
+    h1{font-size:2rem;margin-bottom:12px}
+    .sub{font-size:1rem;margin-bottom:24px}
+    .lead{font-size:.95rem;margin-bottom:20px}
+    h2{font-size:1.5rem}
+    .stage{height:430px}
+    .phone{width:200px;height:418px;border-radius:34px;padding:8px}
+    .phone .scr{border-radius:27px}
+    .t1,.t3{width:110px;height:78px}.t2,.t4{width:78px;height:106px}
+    .grid,.screens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -22px;padding:4px 22px 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+    .grid::-webkit-scrollbar,.screens::-webkit-scrollbar{display:none}
+    .grid>.card{flex:0 0 78%;scroll-snap-align:center;padding:18px}
+    .screens figure{flex:0 0 62%;scroll-snap-align:center}
+    .goals .card .ph{height:130px}
+    .grid>.card.reveal,.screens figure.reveal{opacity:1;transform:none}
+    .track figure{height:140px}
+    .price .card{min-width:0;flex:1 1 140px;padding:18px}
+    .ios{padding:28px 18px}
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
