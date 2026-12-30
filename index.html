@@ -8,7 +8,7 @@
 <meta name="claude:search" content="SportHome programėlės pristatymo svetainė: namų treniruotės su trenerio balso vedimu. Šviesus puslapis su telefono ekranais, pratimų nuotraukomis, Google Play ir App Store mygtukais, kainomis ir el. pašto laukeliu iPhone versijai. Nukreipimo (landing) puslapis.">
 <meta name="description" content="SportHome – namų treniruočių programėlė. Planas pagal tavo tikslą, treneris balsu veda per kiekvieną pratimą, 20–30 min per dieną. Android jau veikia, iPhone – netrukus.">
 <meta property="og:title" content="SportHome – sportas sau">
-<meta property="og:description" content="Treniruotės namuose su trenerio vedimu. Android jau veikia, iPhone – netrukus.">
+<meta property="og:description" content="Treniruotės su trenerio vedimu. Android jau veikia, iPhone – netrukus.">
 <meta property="og:image" content="img/treniruote.webp">
 <meta property="og:type" content="website">
 <style>
@@ -189,8 +189,8 @@
 <div class="hero" id="parsisiusti">
   <div class="wrap">
     <div>
-      <h1>Treniruotės namuose.<br>Su <span class="u">trenerio vedimu</span>.</h1>
-      <p class="sub">SportHome sudaro planą pagal tavo tikslą, o treneris balsu veda per kiekvieną pratimą. 20–30 minučių per dieną namuose – be sporto salės.</p>
+      <h1>Treniruotės<br>su <span class="u">trenerio vedimu</span>.</h1>
+      <p class="sub">SportHome sudaro planą pagal tavo tikslą, o treneris balsu veda per kiekvieną pratimą. 20–30 minučių per dieną – be sporto salės.</p>
       <div class="stores">
         <a class="store live" href="https://play.google.com/store/apps/details?id=app.sporthome" target="_blank" rel="noopener">
           <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M3.6 1.8c-.3.3-.4.7-.4 1.2v18c0 .5.1.9.4 1.2l10-10.2-10-10.2zm11.1 9.1 2.8-2.9L5.3.9c-.4-.2-.8-.3-1.1-.2l10.5 10.2zm0 2.2L4.2 23.3c.3.1.7 0 1.1-.2l12.2-7.1-2.8-2.9zm6-3.5-2.6-1.5-3.1 3.1 3.1 3.1 2.6-1.5c.8-.5.8-1.7 0-3.2z"/></svg>
@@ -357,6 +357,19 @@ f.addEventListener('submit',async e=>{
   catch(err){msg.innerHTML='Nepavyko išsiųsti. Parašyk mums: <a href="mailto:info@sporthome.app" style="color:#fff">info@sporthome.app</a>';}
   finally{bt.disabled=false;}
 });
+</script>
+<script>
+/* Reklamos žymos (utm_*) perduodamos į Google Play */
+(function(){
+  try{
+    var q=new URLSearchParams(location.search),u=new URLSearchParams();
+    q.forEach(function(v,k){if(/^utm_(source|medium|campaign|content|term)$/.test(k)&&v)u.set(k,v.slice(0,100));});
+    if(!u.toString())return;
+    document.querySelectorAll('a[href*="play.google.com/store/apps/details"]').forEach(function(a){
+      var h=new URL(a.href);h.searchParams.set('referrer',u.toString());a.href=h.toString();
+    });
+  }catch(e){}
+})();
 </script>
 </body>
 </html>
