@@ -177,6 +177,16 @@
   }
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<!-- Svetainės statistika be slapukų (Umami, ES). fbclid ir kiti asmeniniai reklamos ID nesiunčiami. 2026-12-31 -->
+<script>
+function shStat(t,p){
+  try{['url','referrer'].forEach(function(k){
+    if(p&&p[k])p[k]=p[k].replace(/([?&])(fbclid|gclid|ttclid|msclkid|igshid)=[^&#]*/g,'$1').replace(/[?&]+(?=#|$)/,'').replace(/\?&+/,'?').replace(/&&+/g,'&');
+  });}catch(e){}
+  return p;
+}
+</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="8066b609-a53d-45b8-9587-cf250b3c7f90" data-domains="sporthome.app,www.sporthome.app" data-before-send="shStat"></script>
 </head>
 <body>
 
@@ -353,7 +363,7 @@ f.addEventListener('submit',async e=>{
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){msg.textContent='Patikrink el. pašto adresą.';return;}
   bt.disabled=true;msg.textContent='Siunčiama…';
   try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:v,platform:'ios',source:location.hostname})});
-    if(!r.ok)throw new Error(r.status);msg.textContent='Ačiū! Parašysim, kai SportHome bus App Store.';f.reset();}
+    if(!r.ok)throw new Error(r.status);msg.textContent='Ačiū! Parašysim, kai SportHome bus App Store.';f.reset();if(window.shEv)shEv('iphone_email_paliktas');}
   catch(err){msg.innerHTML='Nepavyko išsiųsti. Parašyk mums: <a href="mailto:info@sporthome.app" style="color:#fff">info@sporthome.app</a>';}
   finally{bt.disabled=false;}
 });
@@ -369,6 +379,23 @@ f.addEventListener('submit',async e=>{
       var h=new URL(a.href);h.searchParams.set('referrer',u.toString());a.href=h.toString();
     });
   }catch(e){}
+})();
+</script>
+<script>
+/* Statistikos įvykiai. 2026-12-31 */
+(function(){
+  window.shEv=function(n){try{if(window.umami)umami.track(n);}catch(e){}};
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a');if(!a)return;
+    if(a.href.indexOf('play.google.com/store')>-1)shEv('google_play_paspaustas');
+    else if(a.getAttribute('href')==='#iphone')shEv('iphone_paspaustas');
+  },true);
+  var d={};function once(n){if(!d[n]){d[n]=1;shEv(n);}}
+  addEventListener('scroll',function(){
+    var h=document.documentElement,m=h.scrollHeight-innerHeight;if(m<=0)return;
+    var r=scrollY/m;if(r>=.5)once('slinko_50');if(r>=.9)once('slinko_90');
+  },{passive:true});
+  setTimeout(function(){if(!document.hidden)once('isbuvo_15s');},15000);
 })();
 </script>
 </body>
