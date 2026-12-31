@@ -175,6 +175,13 @@
     .price .card{min-width:0;flex:1 1 140px;padding:18px}
     .ios{padding:28px 18px}
   }
+  .plan{padding:34px 0 40px}
+  .plan h2{margin-bottom:26px}
+  .plan dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:980px;margin:0 auto}
+  .plan dl>div{border-top:3px solid var(--blue);padding:16px 4px 0}
+  .plan dt{color:var(--blue);font-weight:800;font-size:1.05rem;margin-bottom:4px}
+  .plan dd{font-size:1.15rem;font-weight:600;line-height:1.35}
+  @media (max-width:700px){.plan{padding:22px 0 26px}.plan h2{margin-bottom:16px}.plan dl{grid-template-columns:1fr;gap:14px}.plan dl>div{border-top:0;border-left:4px solid var(--blue);padding:2px 0 2px 16px}.plan dd{font-size:1.08rem}}
   @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 <!-- Svetainės statistika be slapukų (Umami, ES). fbclid ir kiti asmeniniai reklamos ID nesiunčiami. 2026-12-31 -->
@@ -232,35 +239,8 @@ function shStat(t,p){
   </div>
 </div>
 
-<section style="padding-top:20px">
-  <div class="wrap">
-    <p class="kicker">Kaip tai atrodo</p>
-    <h2>Žiūri, klausai ir darai</h2>
-    <p class="lead">Ekrane – pratimas ir laikmatis, ausyse – treneris: ką daryti, kur jausti, kada keisti pusę. Nieko nereikia skaičiuoti.</p>
-    <div class="video reveal" id="vid">
-      <img src="img/video_itupstai.webp" class="on" alt="SportHome grotuvas: įtūpstai atgal su hanteliais">
-      <img src="img/video_alpinistas.webp" alt="SportHome grotuvas: „Alpinistas“">
-    </div>
-    <div class="vcap reveal"><span class="wave"><i></i><i></i><i></i><i></i></span><span id="vtxt">„Žengk atgal ir leiskis žemyn, liemuo tiesus.“</span></div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="kicker">Kodėl SportHome</p>
-    <h2>Ateini, pasirenki ir darai</h2>
-    <p class="lead">Viskas kita jau sudėliota – nuo apšilimo iki tempimo.</p>
-    <div class="grid">
-      <div class="card reveal"><div class="ic">🎧</div><h3>Trenerio vedimas</h3><p>Balsas veda per kiekvieną pratimą ir primena, į ką atkreipti dėmesį.</p></div>
-      <div class="card reveal"><div class="ic">🎯</div><h3>Planas pagal tikslą</h3><p>Pasirink tikslą, lygį ir kiek dienų per savaitę sportuosi – planą sudėliosim mes.</p></div>
-      <div class="card reveal"><div class="ic">🏠</div><h3>Be sporto salės</h3><p>Užtenka kilimėlio. Kai kurioms treniruotėms – hantelių ar kėdės.</p></div>
-      <div class="card reveal"><div class="ic">⏱️</div><h3>20–30 min per dieną</h3><p>Su apšilimu ir tempimu. Tinka rytą, per pietų pertrauką ar vakare.</p></div>
-    </div>
-  </div>
-</section>
-
-<section style="padding:30px 0 50px">
-  <div class="wrap"><p class="kicker">200+ pratimų</p><h2>Kiekvieną savaitę – vis kitaip</h2><p class="lead">Jėga, kardio, pilvo presas ir tempimas. Pratimai keičiasi, kad neatsibostų, o kūnas stiprėtų.</p></div>
+<section style="padding:26px 0 26px">
+  <div class="wrap"><p class="kicker">200+ pratimų</p><h2>Kiekvieną savaitę – vis kitaip</h2></div>
   <div class="strip"><div class="track" id="track">
     <figure><img src="img/p1.webp" alt=""></figure><figure><img src="img/p2.webp" alt=""></figure><figure><img src="img/p3.webp" alt=""></figure><figure><img src="img/p4.webp" alt=""></figure>
     <figure><img src="img/p5.webp" alt=""></figure><figure><img src="img/p6.webp" alt=""></figure><figure><img src="img/p7.webp" alt=""></figure><figure><img src="img/p8.webp" alt=""></figure>
@@ -268,42 +248,14 @@ function shStat(t,p){
   </div></div>
 </section>
 
-<section class="goals">
+<section class="plan">
   <div class="wrap">
-    <p class="kicker">Programos</p>
-    <h2>Trys tikslai – trys programos</h2>
-    <p class="lead">Kiekvienai – trys lygiai: pradinis, vidutinis ir intensyvus.</p>
-    <div class="grid">
-      <div class="card reveal"><div class="ph"><img src="img/p11.webp" alt=""></div><h3>🔥 Svorio metimas</h3><p>Kardio ir jėga pakaitomis – daugiau judesio, daugiau sudegintų kalorijų.</p></div>
-      <div class="card reveal"><div class="ph"><img src="img/p6.webp" alt=""></div><h3>💪 Gera forma</h3><p>Subalansuotos treniruotės visam kūnui: kojoms, rankoms, nugarai ir pilvo presui.</p></div>
-      <div class="card reveal"><div class="ph"><img src="img/p8.webp" alt=""></div><h3>🏋️ Raumenų jėga</h3><p>Jėgos treniruotės su hanteliais – stipresnis ir tvirtesnis kūnas.</p></div>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <p class="kicker">Programėlė</p>
-    <h2>Viskas vienoje vietoje</h2>
-    <p class="lead">Planas, treniruotės, papildomos programos ir progresas.</p>
-    <div class="screens">
-            <figure class="reveal"><img src="img/treniruote.webp" alt="Treniruotės aprašymas"><figcaption>Treniruotė</figcaption></figure>
-      <figure class="reveal"><img src="img/atrask.webp" alt="Atrask"><figcaption>Atrask</figcaption></figure>
-      <figure class="reveal"><img src="img/progresas.webp" alt="Progresas"><figcaption>Progresas</figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="steps">
-  <div class="wrap">
-    <p class="kicker">Pradžia</p>
-    <h2>Trys žingsniai iki pirmos treniruotės</h2>
-    <p class="lead">Užtrunka mažiau nei minutę.</p>
-    <div class="grid">
-      <div class="card reveal"><h3>Atsisiųsk programėlę</h3><p>Google Play – jau dabar, App Store – netrukus.</p></div>
-      <div class="card reveal"><h3>Atsakyk į kelis klausimus</h3><p>Tikslas, lygis, kiek dienų per savaitę – ir planas paruoštas.</p></div>
-      <div class="card reveal"><h3>Spausk „Pradėti“</h3><p>Treneris pasitiks ir ves per visą treniruotę.</p></div>
-    </div>
+    <h2>Planas prisitaiko prie tavęs</h2>
+    <dl>
+      <div><dt>Tikslas</dt><dd>Numesti svorio, sustiprėti arba palaikyti formą</dd></div>
+      <div><dt>Intensyvumas</dt><dd>Pradinis, vidutinis arba intensyvus</dd></div>
+      <div><dt>Dienos</dt><dd>Nuo 2 iki 5 per savaitę</dd></div>
+    </dl>
   </div>
 </section>
 
@@ -345,12 +297,6 @@ function shStat(t,p){
 
 <script>
 (function(){const im=[...document.querySelectorAll('#ph img')];let i=0;setInterval(()=>{im[i].classList.remove('on');i=(i+1)%im.length;im[i].classList.add('on');},3200);})();
-
-(function(){
-  const fr=[...document.querySelectorAll('#vid > img')], tx=document.getElementById('vtxt');
-  const V=['„Žengk atgal ir leiskis žemyn, liemuo tiesus.“','„Keliai link krūtinės, pečiai virš delnų.“'];
-  let k=0;setInterval(()=>{fr[k].classList.remove('on');k=(k+1)%fr.length;fr[k].style.animation='none';void fr[k].offsetHeight;fr[k].style.animation='';fr[k].classList.add('on');tx.textContent=V[k];},6000);
-})();
 
 (function(){const tr=document.getElementById('track');tr.innerHTML+=tr.innerHTML;})();
 
